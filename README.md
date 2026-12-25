@@ -14,6 +14,12 @@ and Nala.
 You need [Homebrew](https://brew.sh), [MacPorts](https://www.macports.org/install.php),
 or both, on macOS 13 or newer.
 
+**With Homebrew** (use the full name, as Homebrew has an unrelated `pint`):
+
+```
+brew install gamer-h2/tap/pint
+```
+
 **Ready to run** (Apple silicon and Intel), next to `brew`:
 
 ```
@@ -37,7 +43,8 @@ make install      # only MacPorts: make && sudo make install
 
 The ready-made copy is not notarised by Apple. The commands above work as they are, but
 macOS blocks a copy downloaded with a browser until you allow it in System Settings >
-Privacy & Security. To uninstall, delete `pint` from where you put it.
+Privacy & Security. To uninstall, delete `pint` from where you put it, or use
+`brew uninstall gamer-h2/tap/pint`.
 
 ## Use
 
@@ -69,7 +76,7 @@ Privacy & Security. To uninstall, delete `pint` from where you put it.
 - Sizes marked `~` are estimates.
 - MacPorts has no hold feature, so held ports are only held by `pint up`.
 - Homebrew has an unrelated formula also called `pint` (a Prometheus linter). Don't
-  install both in the same place.
+  install both.
 - History and settings are in `~/Library/Application Support/pint`.
 
 For a menu bar app, see [PintPour](https://github.com/GAMER-H2/PintPour).
