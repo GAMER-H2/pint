@@ -11,20 +11,33 @@ and Nala.
 
 ## Install
 
-You need:
+You need [Homebrew](https://brew.sh), [MacPorts](https://www.macports.org/install.php),
+or both, on macOS 13 or newer.
 
-- macOS with [Homebrew](https://brew.sh), [MacPorts](https://www.macports.org/install.php), or both
-- Go 1.24 or newer to build it (`brew install go` or `sudo port install go`)
+**Ready to run** (Apple silicon and Intel), next to `brew`:
+
+```
+curl -fL https://github.com/GAMER-H2/pint/releases/latest/download/pint-macos.tar.gz | tar xz -C "$(brew --prefix)/bin" pint
+```
+
+With only MacPorts, put it in `/usr/local/bin` instead:
+
+```
+sudo mkdir -p /usr/local/bin
+curl -fL https://github.com/GAMER-H2/pint/releases/latest/download/pint-macos.tar.gz | sudo tar xz -C /usr/local/bin pint
+```
+
+**From source**, with Go 1.24 or newer:
 
 ```
 git clone https://github.com/GAMER-H2/pint.git
 cd pint
-make install
+make install      # only MacPorts: make && sudo make install
 ```
 
-This puts `pint` next to `brew`. Without Homebrew it goes in `/usr/local/bin`, which
-needs `make && sudo make install`. Add `PREFIX=/some/dir` to choose another place.
-`make uninstall` removes it.
+The ready-made copy is not notarised by Apple. The commands above work as they are, but
+macOS blocks a copy downloaded with a browser until you allow it in System Settings >
+Privacy & Security. To uninstall, delete `pint` from where you put it.
 
 ## Use
 
@@ -60,3 +73,7 @@ needs `make && sudo make install`. Add `PREFIX=/some/dir` to choose another plac
 - History and settings are in `~/Library/Application Support/pint`.
 
 For a menu bar app, see [PintPour](https://github.com/GAMER-H2/PintPour).
+
+## Licence
+
+[MIT](LICENSE)
